@@ -3,7 +3,6 @@ name: Build Tarjemli APK
 on:
   push:
     branches: [ main, master ]
-  pull_request:
   workflow_dispatch:
 
 jobs:
@@ -13,6 +12,12 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Unzip project
+        run: |
+          test -f Tarjemli.zip || { echo "Tarjemli.zip is missing from the repo root"; exit 1; }
+          unzip -oq Tarjemli.zip
+          ls Tarjemli
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -33,11 +38,12 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build debug APK
+        working-directory: Tarjemli
         run: gradle :app:assembleDebug --stacktrace
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Tarjemli-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: Tarjemli/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
