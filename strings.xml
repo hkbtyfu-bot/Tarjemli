@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ترجملي</string>
+    <string name="app_tagline">ترجمة نصوص الشاشة مباشرةً أثناء اللعب والاستخدام</string>
+
+    <!-- Main -->
+    <string name="status_title">الحالة</string>
+    <string name="btn_start">بدء الترجمة</string>
+    <string name="btn_stop">إيقاف الترجمة</string>
+    <string name="btn_region">تحديد منطقة الترجمة</string>
+    <string name="btn_pause">إيقاف مؤقت</string>
+    <string name="btn_resume">استئناف</string>
+    <string name="lang_source">لغة النص على الشاشة</string>
+    <string name="lang_target">لغة الترجمة</string>
+    <string name="btn_settings">الإعدادات</string>
+    <string name="btn_history">السجل</string>
+    <string name="btn_about">حول التطبيق</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="sec_engine">محرك الترجمة</string>
+    <string name="hint_provider">المزوّد</string>
+    <string name="hint_gemini_key">مفتاح Gemini API</string>
+    <string name="hint_gemini_model">اسم نموذج Gemini</string>
+    <string name="hint_openai_base">عنوان الخادم (Base URL)</string>
+    <string name="hint_openai_key">مفتاح API</string>
+    <string name="hint_openai_model">اسم النموذج</string>
+    <string name="btn_test">اختبار المزوّد</string>
+    <string name="sec_scan">الفحص والتعرف على النص</string>
+    <string name="hint_scan">سرعة الفحص</string>
+    <string name="hint_ocr">جودة OCR</string>
+    <string name="sec_overlay">النافذة العائمة</string>
+    <string name="label_alpha">الشفافية (الوضوح)</string>
+    <string name="label_font">حجم الخط</string>
+    <string name="hint_bg">لون الخلفية</string>
+    <string name="sw_clear">مسح الترجمة عند اختفاء النص</string>
+    <string name="sec_quality">تحسين جودة الترجمة</string>
+    <string name="hint_glossary">قاموس المصطلحات (سطر لكل مصطلح: Term=الترجمة)</string>
+    <string name="hint_game">وصف اللعبة أو القصة (اختياري)</string>
+    <string name="btn_clear_cache">مسح ذاكرة الترجمة المؤقتة</string>
+    <string name="btn_save">حفظ</string>
+
+    <!-- History -->
+    <string name="history_title">سجل الترجمات</string>
+    <string name="history_empty">لا توجد ترجمات محفوظة بعد</string>
+    <string name="btn_clear_history">مسح السجل</string>
+
+    <!-- About -->
+    <string name="about_title">حول التطبيق</string>
+    <string name="about_desc">ترجملي يلتقط منطقة تحددها من الشاشة، يتعرّف على النص فيها، ثم يترجمه ويعرضه في نافذة عائمة. المعالجة تتم على الجهاز، ولا يُرسل إلى مزوّد الترجمة الإلكتروني إلا النص المقروء (وليس صور الشاشة).</string>
+    <string name="about_privacy">الخصوصية: التقاط الشاشة يتم فقط بعد موافقتك، ويتوقف فور إيقاف الترجمة. مفاتيح API تُخزَّن مشفّرة على جهازك فقط.</string>
+    <string name="about_credits">يستخدم المشروع: Google ML Kit (التعرف على النص والترجمة على الجهاز)، Material Components، Kotlin Coroutines.</string>
+    <string name="about_rights">جميع الحقوق محفوظة © 2026 — مطوّر تطبيق ترجملي</string>
+
+    <!-- Overlay -->
+    <string name="ov_hint_select">اسحب بإصبعك لرسم منطقة النص، ثم حرّكها أو غيّر حجمها</string>
+    <string name="ov_confirm">تأكيد</string>
+    <string name="ov_cancel">إلغاء</string>
+    <string name="cd_pause">إيقاف مؤقت / استئناف</string>
+    <string name="cd_select">تحديد المنطقة</string>
+    <string name="cd_minimize">إخفاء</string>
+    <string name="cd_close">إيقاف الترجمة</string>
+    <string name="cd_resize">تغيير الحجم</string>
+    <string name="cd_bubble">إظهار نافذة الترجمة</string>
+
+    <!-- Notification -->
+    <string name="notif_channel">خدمة الترجمة</string>
+    <string name="notif_title">ترجملي يعمل</string>
+    <string name="notif_text">يراقب منطقة الترجمة المحددة</string>
+    <string name="notif_pause">إيقاف مؤقت</string>
+    <string name="notif_resume">استئناف</string>
+    <string name="notif_region">تحديد المنطقة</string>
+    <string name="notif_toggle">إظهار/إخفاء</string>
+    <string name="notif_stop">إيقاف</string>
+
+    <string-array name="providers">
+        <item>على الجهاز (مجاني بدون مفتاح)</item>
+        <item>Google Gemini (جودة عالية — يحتاج مفتاح)</item>
+        <item>متوافق مع OpenAI (OpenAI / OpenRouter / Groq…)</item>
+    </string-array>
+    <string-array name="scan_speeds">
+        <item>سريع جداً (0.3 ث)</item>
+        <item>سريع (0.6 ث)</item>
+        <item>متوازن (1 ث)</item>
+        <item>موفّر للبطارية (1.5 ث)</item>
+    </string-array>
+    <string-array name="ocr_qualities">
+        <item>سريع</item>
+        <item>متوازن</item>
+        <item>عالٍ (للخطوط الصغيرة)</item>
+    </string-array>
+    <string-array name="bg_colors">
+        <item>أسود</item>
+        <item>رمادي داكن</item>
+        <item>أزرق داكن</item>
+        <item>بني داكن</item>
+        <item>أبيض</item>
+    </string-array>
+</resources>
